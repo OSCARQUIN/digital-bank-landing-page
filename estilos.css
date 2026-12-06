@@ -1,0 +1,53 @@
+/* VARIABLES <> CUSTOM PROPERTIES */
+
+:root {
+
+  /* FONTS */
+
+  --font-primary: "Public Sans", sans-serif;
+  --font-size: 18px;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  /* COLORS */
+
+  --primary-color-blue: hsl(233, 26%, 24%);
+  --primary-color-green: hsl(136, 64%, 51%);
+  --primary-color-cyan: hsl(192, 69%, 51%);
+
+  --neutral-color-gray600: hsl(233, 8%, 62%);
+  --neutral-color-gray100: hsl(220, 16%, 96%);
+  --neutral-color-gray50: hsl(0, 0%, 98%);
+  --neutral-color-white: hsl(0, 100%, 100%);
+}
+
+
+/* GENERALES */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-regular);
+  background-color: var(--neutral-color-white);
+  color: var(--primary-color-blue);
+}
+
+img {
+  /* RWD para imágenes */
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
