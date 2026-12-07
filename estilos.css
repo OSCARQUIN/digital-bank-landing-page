@@ -134,15 +134,6 @@ a {
   align-items: center;
 }
 
-/*
-TAMAÑOS DE PANTALLA SUGERIDOS:
-
-576px  -> pantallas pequeñas (celulares)
-768px  -> pantallas pequeñas (tablets y celulares)
-992px  -> pantallas medianas (Desktop)
-1280px -> pantallas grandes (Desktops, TVs)
-*/
-
 /* Estos estilos se aplican para Desktop */
 
 @media (min-width: 992px) {
@@ -180,7 +171,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
   background-size: cover;
 
   width: 100vw;
-  height: 340px;
+  height: 280px;
 
   position: relative;
   overflow: hidden;
@@ -209,7 +200,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 }
 
 .hero__title {
-  font-size: 2.2rem;
+  font-size: 1.8rem;
   font-weight: var(--font-weight-light);
   line-height: 1.2;
 }
@@ -290,11 +281,11 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
   }
 
   .hero__image img {
-  width: 767px;
-  max-width: none;
+  width: 55%;
+  max-width: 767px;
 
   top: -140px;
-  right: -130px;
+  right: 0;
   left: auto;
 
   transform: none;
@@ -596,5 +587,18 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 
   .footer__copyright {
     text-align: right;
+  }
+}
+
+
+/* HERO MOBILE SMALL */
+
+@media (max-width: 375px) {
+  .hero__title {
+    font-size: 1.8rem;
+  }
+
+  .hero__image {
+    height: 280px;
   }
 }
