@@ -1,8 +1,9 @@
-/* VARIABLES <> CUSTOM PROPERTIES */
+/*********************************************************************/
+/* VARIABLES */
 
 :root {
-
-  /* FONTS */
+/*********************************************************************/
+/* FUENTES */
 
   --font-primary: "Public Sans", sans-serif;
   --font-size: 18px;
@@ -10,7 +11,8 @@
   --font-weight-regular: 400;
   --font-weight-bold: 700;
 
-  /* COLORS */
+/*********************************************************************/
+/* COLORES */
 
   --primary-color-blue: hsl(233, 26%, 24%);
   --primary-color-green: hsl(136, 64%, 51%);
@@ -22,8 +24,8 @@
   --neutral-color-white: hsl(0, 100%, 100%);
 }
 
-
-/* GENERALES */
+/*********************************************************************/
+/* ESTILOS GENERALES */
 
 * {
   box-sizing: border-box;
@@ -43,7 +45,7 @@ body {
 }
 
 img {
-  /* RWD para imágenes */
+  
   max-width: 100%;
   height: auto;
 }
@@ -53,7 +55,7 @@ a {
   text-decoration: none;
 }
 
-/* UTILS */
+
 
 .wrapper {
   width: min(100% - 3rem, 1110px);
@@ -61,8 +63,8 @@ a {
   margin: 0 auto;
 }
 
-/* HEADER SECTION */
-
+/*********************************************************************/
+/*HEADER*/
 .header {
   position: relative;
   z-index: 10;
@@ -134,8 +136,8 @@ a {
   align-items: center;
 }
 
-/* Estos estilos se aplican para Desktop */
-
+/*********************************************************************/
+/* HEADER - DESKTOP */
 @media (min-width: 992px) {
   .header__nav {
     display: flex;
@@ -151,8 +153,8 @@ a {
 }
 
 
-
-/* HERO SECTION */
+/*********************************************************************/
+/*HERO*/
 
 .hero {
   background-color: var(--neutral-color-gray50);
@@ -235,7 +237,8 @@ a {
   opacity: .7;
 }
 
-/* HERO DESKTOP */
+/*********************************************************************/
+/* HERO - DESKTOP */
 
 @media (min-width: 992px) {
   .hero {
@@ -293,7 +296,8 @@ a {
 }
 
 
-/* BENEFITS SECTION */
+/*********************************************************************/
+/*BENEFITS*/
 
 .benefits {
   background-color: var(--neutral-color-gray100);
@@ -347,7 +351,8 @@ a {
   line-height: 1.6;
 }
 
-/* BENEFITS TABLET */
+/*********************************************************************/
+/* BENEFITS - TABLET */
 
 @media (min-width: 768px) {
   .benefits__grid {
@@ -356,8 +361,8 @@ a {
 }
 
 
-/* BENEFITS DESKTOP */
-
+/*********************************************************************/
+/* BENEFITS - DESKTOP */
 @media (min-width: 992px) {
   .benefits {
     padding: 5.5rem 0;
@@ -381,7 +386,8 @@ a {
   }
 }
 
-/* ARTICLES SECTION */
+/*********************************************************************/
+/* ARTICLES */
 
 .articles {
   background-color: var(--neutral-color-gray50);
@@ -443,15 +449,17 @@ a {
   color: var(--primary-color-green);
 }
 
-/* ARTICLES TABLET */
-
+/*********************************************************************/
+/*ARTICLES - TABLET*/
 @media (min-width: 768px) {
   .articles__grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* ARTICLES DESKTOP */
+/*********************************************************************/
+/*ARTICLES - DESKTOP */
+
 
 @media (min-width: 992px) {
   .articles {
@@ -467,7 +475,9 @@ a {
   }
 }
 
-/* FOOTER SECTION */
+/*********************************************************************/
+/* FOOTER */
+
 
 .footer {
   background-color: var(--primary-color-blue);
@@ -562,7 +572,8 @@ a {
   text-align: center;
 }
 
-/* FOOTER DESKTOP */
+/*********************************************************************/
+/* FOOTER - DESKTOP */
 
 @media (min-width: 992px) {
   .footer__wrapper {
@@ -591,7 +602,8 @@ a {
 }
 
 
-/* HERO MOBILE SMALL */
+/*********************************************************************/
+/* MOBILE SMALL */
 
 @media (max-width: 375px) {
   .hero__title {
